@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bioresearch-intelligence
+    runtime: python
+    plan: free
+    buildCommand: python -m unittest test_app
+    startCommand: python app.py
+    healthCheckPath: /api/health
