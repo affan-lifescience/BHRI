@@ -1,4 +1,11 @@
 # BioResearch Intelligence (Phase 4 foundation)
+🌐 Live Demo
+
+Explore the project: "BHRI – BioHealth & Research Intelligence" (https://odd-mountain-7d96.affanabdulgafoor123.workers.dev/)
+
+Deployment: Cloudflare Workers
+
+Development Status: Work in Progress
 
 Python 3.10+; no packages to install.
 
